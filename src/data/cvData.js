@@ -9,7 +9,7 @@ export const cvData = {
     whatsapp: "https://wa.me/923152344580?text=Hello%20Huzaifa,%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect.",
     location: "Karachi, Pakistan",
     image: "/huzaifa_profile.jpg",
-    github: "https://github.com/HuzaifaFarooq-CyberAI",
+    github: "https://github.com/KalixVenom",
     linkedin: "https://www.linkedin.com/in/hafiz-muhammad-huzaifa-farooq-1049882a5",
     objective: "Motivated A-Level student specializing in Computer Science, with a strong interest in Cybersecurity and Artificial Intelligence. Eager to build a professional career in these emerging fields by leveraging a solid foundation in programming, pseudocode, and logical problem-solving. Passionate about expanding technical knowledge and contributing to innovative IT and CS solutions."
   },
